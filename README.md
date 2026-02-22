@@ -1,6 +1,6 @@
 # CS50 2025 — Problem Sets & Final Project
 
-This repository contains my submissions for **CS50 Introduction to Computer Science (2025)**. Each folder corresponds to a problem set or project as specified in the course.
+This repository contains my submissions for Harvard University's **CS50 Introduction to Computer Science (2025)** (https://cs50.harvard.edu/x/). Each folder corresponds to a problem set or project as specified in the course.
 
 ---
 

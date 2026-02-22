@@ -1,0 +1,33 @@
+body {
+    width = 80%
+    margin: auto;
+    background-color: #ffd7d1;
+}
+
+header {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+}
+
+nav > ul {
+    align-items: center;
+    list-style: none;
+    justify-content: center;
+
+}
+
+nav > ul > li > a {
+    text-decoration: none;
+}
+
+nav > ul > li > a:hover {
+    text-decoration: underline;
+}
+
+.dark-mode {
+  background-color: black !important;
+  color: white !important;
+}

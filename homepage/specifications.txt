@@ -1,0 +1,24 @@
+tags used:
+html
+head
+link
+script
+title
+header
+h1
+nav
+ul
+body
+li
+a
+p
+main
+section
+div
+
+Javascript implementation:
+To switch between darkmode/lightmode
+
+Bootstrap implementation:
+Website aesthetics
+

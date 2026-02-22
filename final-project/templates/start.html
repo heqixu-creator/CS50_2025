@@ -1,0 +1,44 @@
+{% extends "layout.html" %}
+{% block title %}Start Focus{% endblock %}
+
+{% block main %}
+<div class="d-flex justify-content-center mt-5">
+    <!-- Use the reusable card class -->
+    <div class="card">
+
+        <h2 class="mb-4 text-center">Start Focus</h2>
+
+        <form action="/start" method="post">
+
+            <div class="mb-3">
+                <label class="form-label">Category</label>
+                <select name="category" class="form-select" required>
+                    <option>Study</option>
+                    <option>Hobby</option>
+                    <option>College Apps</option>
+                    <option>Rest</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Duration (minutes)</label>
+                <input
+                    type="number"
+                    name="duration"
+                    min="5"
+                    max="180"
+                    required
+                    class="form-control"
+                    placeholder="e.g. 45"
+                >
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Start Focus
+            </button>
+
+        </form>
+
+    </div>
+</div>
+{% endblock %}

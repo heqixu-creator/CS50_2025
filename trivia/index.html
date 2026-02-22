@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trivia!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+    <style>
+        .answer-label {
+            display: inline-block;
+            padding: 5px 10px;
+            margin: 2px 0;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .correct { background-color: green; color: white; }
+        .incorrect { background-color: red; color: white; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Trivia!</h1>
+    </div>
+
+    <div class="container">
+        <!-- Part 1: Multiple Choice -->
+        <div class="section">
+            <h2>Part 1: Multiple Choice </h2>
+            <hr>
+            <h3>Which isolated gaseous atom has a total of five electrons occupying spherically shaped orbitals? </h3>
+
+            <form id="mcqForm">
+                <input type="radio" id="option1" name="question" value="sodium">
+                <label for="option1" class="answer-label">sodium</label><br>
+
+                <input type="radio" id="option2" name="question" value="fluorine">
+                <label for="option2" class="answer-label">fluorine</label><br>
+
+                <input type="radio" id="option3" name="question" value="boron">
+                <label for="option3" class="answer-label">boron</label><br>
+
+                <input type="radio" id="option4" name="question" value="potassium">
+                <label for="option4" class="answer-label">potassium</label><br>
+            </form>
+            <p id="feedback"></p>
+        </div>
+
+        <!-- Part 2: Free Response -->
+        <div class="section">
+            <h2>Part 2: Free Response</h2>
+            <hr>
+            <h3>Who is RI's current principal?</h3>
+            <input type="text" id="freeResponse" placeholder="Type your answer here" autofocus>
+            <p id="freeFeedback"></p>
+        </div>
+    </div>
+
+    <script>
+        // ----- Multiple Choice -----
+        const correctAnswer = "sodium"; // change if needed
+        const mcqForm = document.getElementById("mcqForm");
+        const feedback = document.getElementById("feedback");
+
+        const radioButtons = mcqForm.querySelectorAll("input[name='question']");
+
+        radioButtons.forEach(radio => {
+            radio.addEventListener("change", () => {
+                // Reset all labels
+                mcqForm.querySelectorAll(".answer-label").forEach(label => {
+                    label.classList.remove("correct", "incorrect");
+                });
+
+                // Get the label associated with selected radio
+                const selectedLabel = mcqForm.querySelector(`label[for='${radio.id}']`);
+
+                if (radio.value === correctAnswer) {
+                    selectedLabel.classList.add("correct");
+                    feedback.textContent = "Correct!";
+                    feedback.style.color = "green";
+                } else {
+                    selectedLabel.classList.add("incorrect");
+                    feedback.textContent = "Incorrect";
+                    feedback.style.color = "red";
+                }
+            });
+        });
+
+        // ----- Free Response -----
+        const correctFreeAnswer = "Aaron Loh";
+        const freeInput = document.getElementById("freeResponse");
+        const freeFeedback = document.getElementById("freeFeedback");
+
+        freeInput.addEventListener("change", () => {
+            if (freeInput.value.trim().toLowerCase() === correctFreeAnswer.toLowerCase()) {
+                freeFeedback.textContent = "Correct!";
+                freeFeedback.style.color = "green";
+            } else {
+                freeFeedback.textContent = "Incorrect";
+                freeFeedback.style.color = "red";
+            }
+        });
+    </script>
+</body>
+</html>

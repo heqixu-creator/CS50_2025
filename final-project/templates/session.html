@@ -1,0 +1,11 @@
+<h2>Focus Session</h2>
+<p id="timer"></p>
+
+<form id="completeForm" action="/complete" method="post">
+    <input type="hidden" name="session_id" value="{{ session_id }}">
+</form>
+
+<script src="/static/timer.js"></script>
+<script>
+    startTimer({{ duration }})
+</script>

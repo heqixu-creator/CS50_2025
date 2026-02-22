@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: Sorted numbers were rearranged much faster than random/reversed numbers.
+
+sort2 uses: merge sort
+
+How do you know?: All groups of numbers were rearranged correctly much faster than sort1 or sort3.
+
+sort3 uses: selection sort
+
+How do you know?: No improvement between sorted and reversed/random piles of the same number of inputs.

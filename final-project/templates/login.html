@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Log In
+{% endblock %}
+
+{% block main %}
+<div class="login-page d-flex justify-content-center align-items-center min-vh-100">
+    <div class="login-container">
+    <h1 class="login-title">Polaris</h1>
+    <h3 class="login-description">Dream with direction</h3>
+    <form action="/login" method="post">
+        <div class="mb-3">
+            <input autocomplete="off" autofocus class="form-control mx-auto w-auto" name="username" placeholder="Username" type="text">
+        </div>
+        <div class="mb-3">
+            <input class="form-control mx-auto w-auto" name="password" placeholder="Password" type="password">
+        </div>
+        <button type="submit" data-mdb-button-init data-mdb-ripple-init class="btn btn-primary btn-block mb-3">Log In</button>
+    </form>
+
+    <p>
+        Don't have an account yet?
+        <a href="/register">Register here</a>
+    </p>
+</div>
+{% endblock %}
+

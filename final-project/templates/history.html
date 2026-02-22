@@ -1,0 +1,31 @@
+{% extends "layout.html" %}
+
+{% block title %}History{% endblock %}
+
+{% block main %}
+<div class="history-container">
+    <h2>Focus History</h2>
+
+    {% if sessions %}
+    <table class="history-table">
+        <tr>
+            <th>Date</th>
+            <th>Category</th>
+            <th>Duration</th>
+            <th>Reflection</th>
+        </tr>
+
+        {% for s in sessions %}
+        <tr>
+            <td>{{ s.start_time }}</td>
+            <td>{{ s.category }}</td>
+            <td>{{ s.duration }}</td>
+            <td>{{ s.note or "-" }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+    <p>No sessions yet.</p>
+    {% endif %}
+</div>
+{% endblock %}

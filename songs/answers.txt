@@ -1,0 +1,23 @@
+The average energy of the music of the listener was 0.65906, so the audio aura of their music can be characterised as purple (entertaining and energetic).
+However, this is not the most representative method to determine the listener's audio aura.
+A better way would be to take into account the average danceability and valence, and then make a judgement.
+
++-------------------+
+| AVG(danceability) |
++-------------------+
+| 0.71646           |
++-------------------+
+This shows that the danceability of the songs is fairly high, suggesting a very upbeat tempo.
+
++--------------+
+| AVG(valence) |
++--------------+
+| 0.484443     |
++--------------+
+This shows that the "mood" (happiness/sadness) of the songs is average.
+
+Taking into account all of these features, we can now more conclusively deduce that the overall danceability, energy and valence is above average, and thus characterise their audio aura as purple.
+
+
+
+

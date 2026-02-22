@@ -4,6 +4,18 @@ This repository contains my submissions for **CS50 Introduction to Computer Scie
 
 ---
 
+## Relevant skills
+
+| Skill area | Where it appears in this repository |
+|------------|-------------------------------------|
+| **Python programming** | Multiple problem sets: `sentimental-*` (hello, mario, cash, readability), `dna`, `trivia`, and full-stack Flask apps in `birthdays/`, `finance/`, and `final-project/`. |
+| **Text / pattern interpretation** | **Readability** and **sentimental-readability**: analysing text to infer characteristics. **DNA**: pattern matching over sequences — detecting patterns in structured or text-like data. |
+| **Data handling & storage** | **SQL** (`movies/`, `fiftyville/`) and **SQLite** in Flask apps: storing, querying, and structuring data. |
+| **Web interfaces** | **Flask** apps (birthdays, finance, final project): back-end logic and simple UIs — dashboards or web-based tools. |
+| **Algorithmic thinking** | C and Python (e.g. **speller**, **runoff**, **recover**, **dna**): designing and implementing efficient algorithms. |
+
+---
+
 ## Overview for reviewers
 
 - **Structure:** One directory per assignment; folder names match the CS50 problem set names (e.g. `cash`, `readability`, `finance`).
